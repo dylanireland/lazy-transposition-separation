@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Likelihood orders for random transpositions and random involutions"
+type: software
+authors:
+  - family-names: Ireland
+    given-names: Dylan
+version: 1.0.0
+date-released: 2026-12-24
+license: MIT
+abstract: >-
+  Which permutations are more likely than others after t steps of a random walk on the symmetric group? This
+  repository has a paper that answers several questions of M. Bernstein for the random transposition walk and for the
+  involution walk, and two programs that check it. The paper uses a known theorem of G. White and A. Vazquez Velasco
+  on the lazy transposition walk. Not peer reviewed. The programs are under the MIT License. The paper and the text
+  are under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+keywords:
+  - random transpositions
+  - likelihood order
+  - symmetric group
+  - involution walk
+  - symmetric functions
