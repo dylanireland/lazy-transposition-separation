@@ -71,7 +71,7 @@ theorem for up to 30 cards in the second answer rests on this program:
 
     python3 second_check.py 30
 
-goes through the whole range and takes less than three minutes. Both programs run on GitHub after every change. They
+goes through the whole range and takes less than three minutes. They
 compute with whole numbers and fractions, without rounding. All other theorems of the paper have proofs that can be
 read without the programs, except for a finite list of numbers for 8 to 18 cards in the third answer.
 
