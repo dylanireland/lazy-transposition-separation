@@ -2,7 +2,7 @@
 
 By Dylan Ireland, December 2026. Not peer reviewed. Corrections are welcome: please open an issue.
 
-<!-- paper: add the Hexagon link here -->
+The paper is on Hexagon: [hexagon:2612.10702](https://hexagonmath.org/2612.10702).
 
 Shuffle a deck by exchanging two random cards again and again. In the long run all orders of the deck are equally
 likely. Which orders are ahead on the way there, and which ones are behind? M. Bernstein studied this question

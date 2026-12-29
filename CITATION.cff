@@ -7,6 +7,7 @@ authors:
     given-names: Dylan
 version: 1.0.0
 date-released: 2026-12-24
+url: "https://hexagonmath.org/2612.10702"
 license: MIT
 abstract: >-
   Which permutations are more likely than others after t steps of a random walk on the symmetric group? This
