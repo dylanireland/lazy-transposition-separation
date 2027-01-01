@@ -52,6 +52,9 @@ perfectly. G. White [4] found this in 2019 for the probability 1/2. A. Vázquez 
 the least likely kind of order, with an exact formula for the separation distance. This answered a question of L.
 Teyssier [6]. The paper contains a short proof of the theorem with other methods, because the rest builds on it.
 
+In a later and independent preprint of 25 December 2026, Y. Shmalo [8] proved by another method that in continuous time
+joining two cycles never makes an order more likely. This is the continuous-time part of Theorem 1.1 of the paper.
+
 For a large number of steps, of the order n^2, the first three questions had been answered by Bernstein [2].
 
 For shuffles that exchange only neighboring cards, G. White [7] proved a theorem of the same kind in 2016, with another
@@ -95,11 +98,14 @@ How the work was made is stated in the Acknowledgments of the paper.
 4. G. White, [A strong stationary time for random transpositions](https://arxiv.org/abs/1910.00770), preprint, 2019.
 5. A. Vázquez Velasco, [Exact separation for continuous-time random
    transpositions](https://github.com/aadrianvv/kiwi-math-slopdrop/blob/76ef33ca693affbf0827a8017a064d3c7183d79b/results/analysis-probability-and-optimization/s0100-random-transpositions-exact-separation/PROOF.md),
-   result S0100 of the collection kiwi-math-slopdrop, 22 December 2026.
+   result S0100 of the collection kiwi-math-slopdrop, 22 December 2026. Seen on 24 December 2026; on 1 January 2027 the
+   repository was no longer available.
 6. L. Teyssier, [Every cutoff profile is possible](https://arxiv.org/abs/2509.23069), *Electronic Journal of
    Probability* 31 (2026), 1-17, Question 5.2.
 7. G. White, [The weak Bruhat order for random walks on Coxeter groups](https://arxiv.org/abs/1611.04098), preprint,
    2016, Theorems 1 and 21.
+8. Y. Shmalo, [Merging cycles in the random transposition walk](https://zenodo.org/records/25626096), preprint, Zenodo,
+   25 December 2026.
 
 The paper has the full list of references.
 
